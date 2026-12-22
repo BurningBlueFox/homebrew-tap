@@ -1,8 +1,8 @@
 class Bytr < Formula
   desc "Inspect C++ object layouts and reorder fields to reduce padding"
   homepage "https://github.com/BurningBlueFox/bytr"
-  url "https://github.com/BurningBlueFox/bytr/releases/download/v1.0.0/bytr-1.0.0.tar.gz"
-  sha256 "3f48b0687fbd5089c0ac12c88550d65cf6b6f6de2aadb9c1bca3974e9f68ae70"
+  url "https://github.com/BurningBlueFox/bytr/releases/download/v1.0.1/bytr-1.0.1.tar.gz"
+  sha256 "32404dd59397b05e653644e69ae4f6e7c3cdc893dcf3aeeb529d75397eb64c25"
   license "MIT"
 
   depends_on "cmake" => :build
